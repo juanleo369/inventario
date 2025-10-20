@@ -1,4 +1,4 @@
-namespace inventario.Models
+namespace inventario.Modelos.ViewModels
 {
     public class ErrorViewModel
     {

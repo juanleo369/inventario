@@ -1,7 +1,7 @@
 ﻿using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
 
-namespace inventario.Data
+namespace inventario.BL.Data
 {
     public class ApplicationDbContext : IdentityDbContext
     {

@@ -1,5 +1,5 @@
 using System.Diagnostics;
-using inventario.Models;
+using inventario.Modelos.ViewModels;
 using Microsoft.AspNetCore.Mvc;
 
 namespace inventario.Controllers
